@@ -25,7 +25,7 @@ async def get_user(user_id: int):
         return UserInfo(
             id=user.id,
             name=user.name,
-            age=user.age,
+            age=0,
             male=user.male
         )
 
@@ -40,7 +40,7 @@ async def get_users():
             users.append(UserInfo(
                 id=user.id,
                 name=user.name,
-                age=user.age,
+                age=0,
                 male=user.male
             ))
 
